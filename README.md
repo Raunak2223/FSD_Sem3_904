@@ -42,6 +42,3 @@ Full Stack Development Workshop I · Semester III · 25VA351
 2. Use Node.js 22.13 or later. For projects with a package.json, run `npm install` before `npm start`. Run one server at a time to avoid port conflicts.
 3. Use a dedicated MongoDB test database for database exercises. Experiments 7 and 8 require the MongoDB shell. The last two projects also support `docker compose up --build`.
 
-## Source
-
-The numbered projects were adapted from [Hariom Mourya’s FSD coursework](https://github.com/hariommourya/FSD-Semester-III). The original Assignment 1 script remains in its existing location.
